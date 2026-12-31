@@ -37,4 +37,4 @@ A short manifesto about artificial intelligence, published in 100 languages. One
 ## Conventions
 
 - File names are language codes: `manifesto/<code>.md`.
-- The first line is the title. The second line of a translation is the machine translation mark.
+- The first line is the title. In a translation that no native speaker has checked, the machine translation mark follows the title.

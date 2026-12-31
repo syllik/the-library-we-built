@@ -24,7 +24,7 @@ We all built this library. Use it for good.
 
 The original is [Russian](manifesto/ru.md), the native language of the author. The author approved the English text too, but is not a native speaker of English. If you are, please [check the English text](https://github.com/syllik/the-library-we-built/issues/5).
 
-The other 98 texts are machine translations. AI reviewers compared them with the original. A native speaker has checked the [Thai](manifesto/th.md) text. Nobody has checked the other 97 yet, and each file says so in its own language. The meaning is the same everywhere. Only the images in the paragraph about the source of knowledge change, so that they are familiar to the reader.
+The other 98 texts are machine translations. AI reviewers compared them with the original. A native speaker has checked the [Thai](manifesto/th.md) text. No native speaker has checked the other 97 yet, and each file says so in its own language. The meaning is the same everywhere. Only the images in the paragraph about the source of knowledge change, so that they are familiar to the reader.
 
 If you see a mistake in your language, please [open an issue](https://github.com/syllik/the-library-we-built/issues/new).
 
