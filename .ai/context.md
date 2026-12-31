@@ -28,7 +28,8 @@ A short manifesto about artificial intelligence, published in 100 languages. One
 
 ## Constraints
 
-- The Russian original (`manifesto/ru.md`) and the English text (`manifesto/en.md`) are frozen by the owner. Do not edit them.
+- The Russian original (`manifesto/ru.md`) is the base and is frozen by the owner. Do not edit it.
+- The English text (`manifesto/en.md`, repeated in `README.md`) changes only after a native speaker's review in #5 and with the owner's approval. Keep both copies the same.
 - The other files are machine translations. Each one says so in its own language until a native speaker has checked it.
 - The meaning is the same in every language. Only the images in the paragraph about the source of knowledge differ: they are chosen to be familiar to the readers of that language.
 - Do not compare AI with a living object of worship or with scripture.
@@ -36,4 +37,4 @@ A short manifesto about artificial intelligence, published in 100 languages. One
 ## Conventions
 
 - File names are language codes: `manifesto/<code>.md`.
-- The first line is the title. The second line of a translation is the machine translation mark.
+- The first line is the title. In a translation that no native speaker has checked, the machine translation mark follows the title.
