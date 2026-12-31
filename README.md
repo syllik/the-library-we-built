@@ -26,7 +26,7 @@ The original is [Russian](manifesto/ru.md), the native language of the author. T
 
 The other 98 texts are machine translations. AI reviewers compared them with the original. A native speaker has checked the [Thai](manifesto/th.md) text. No native speaker has checked the other 97 yet, and each file says so in its own language. The meaning is the same everywhere. Only the images in the paragraph about the source of knowledge change, so that they are familiar to the reader.
 
-If you see a mistake in your language, please [open an issue](https://github.com/syllik/the-library-we-built/issues/new).
+Every language has its own issue. If you see a mistake, please find your language in [the list](https://github.com/syllik/the-library-we-built/issues/3) and write there.
 
 | Language | In English | Title |
 | --- | --- | --- |
